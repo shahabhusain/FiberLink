@@ -1,0 +1,298 @@
+{
+  "meta": {
+    "siteName": "FiberLink",
+    "homeTitle": "Fiber internet in Peshawar",
+    "homeDescription": "FiberLink home fiber in Peshawar from Rs. 2,900 a month, tax included. 20 to 300 Mbps with 200+ channels, OTT apps, and dual-band WiFi. Send your CNIC request on WhatsApp.",
+    "plansTitle": "Home fiber plans and prices",
+    "plansDescription": "FiberLink Peshawar plans: 20, 30, 40, 50, 100, and 300 Mbps. Monthly prices in PKR, tax included. Every plan includes 200+ channels, OTT apps, and dual-band WiFi.",
+    "businessTitle": "Business fiber in Peshawar",
+    "businessDescription": "Dedicated fiber for offices, clinics, and shops in Peshawar. Ask FiberLink on WhatsApp about static IP, multi-site links, and a site visit.",
+    "coverageTitle": "Fiber coverage in Peshawar",
+    "coverageDescription": "FiberLink neighbourhoods in Peshawar, including Hayatabad, University Town, Saddar, Gulbahar, and Tehkal. Confirm your street on WhatsApp.",
+    "contactTitle": "Contact FiberLink Peshawar",
+    "contactDescription": "Request FiberLink in Peshawar with your name, CNIC, mobile, and address. The form opens WhatsApp. Map, hours, and the sales line are here too."
+  },
+  "a11y": {
+    "skip": "Skip to content",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "close": "Close",
+    "language": "Language",
+    "theme": "Color theme",
+    "themeDark": "Switch to dark mode",
+    "themeLight": "Switch to light mode"
+  },
+  "nav": {
+    "home": "Home",
+    "plans": "Plans",
+    "business": "Business",
+    "coverage": "Coverage",
+    "contact": "Contact",
+    "apply": "Apply"
+  },
+  "cta": {
+    "whatsapp": "WhatsApp",
+    "call": "Call",
+    "callAria": "Call FiberLink on {phone}",
+    "whatsappAria": "Message FiberLink on WhatsApp",
+    "getPlan": "Get this plan",
+    "viewPlans": "View plans",
+    "talkBusiness": "Ask about business fiber"
+  },
+  "hero": {
+    "eyebrow": "Peshawar · home fiber",
+    "title": "Fiber for the neighbourhoods of Peshawar.",
+    "subtitle": "Monthly plans from Rs. 2,900 to Rs. 25,999, tax included. 20 to 300 Mbps. Every plan includes 200+ channels, OTT apps, and dual-band WiFi.",
+    "noForms": "Send your name, CNIC, and address on WhatsApp. This site does not keep a copy.",
+    "tax": "Tax included",
+    "channels": "200+ channels",
+    "reach": "WhatsApp or call",
+    "spotlightEyebrow": "New home plan",
+    "spotlightBody": "A lighter monthly price for smaller households. Same channels, OTT apps, and dual-band WiFi as the faster plans."
+  },
+  "areaChecker": {
+    "label": "Your area in Peshawar",
+    "placeholder": "Hayatabad, Saddar, Tehkal…",
+    "submit": "Check on WhatsApp",
+    "hint": "We confirm the street on WhatsApp before any visit.",
+    "listLabel": "Matching areas",
+    "core": "On our list",
+    "ask": "Ask us to check",
+    "statusCore": "{area} is on our Peshawar list. We still confirm the street before a visit.",
+    "statusAsk": "Send {area} and we will say whether we can install there.",
+    "statusCustom": "We will ask the team to check {area}.",
+    "empty": "No exact match. Send it anyway — we will check."
+  },
+  "included": {
+    "eyebrow": "On every plan",
+    "title": "Same extras, whatever the speed.",
+    "subtitle": "The monthly price changes with speed. These three do not.",
+    "channels": "200+ channels",
+    "channelsBody": "A television lineup included with the fiber, not sold as a separate package.",
+    "ott": "OTT apps",
+    "ottBody": "Streaming apps included with the connection.",
+    "wifi": "Dual-band WiFi",
+    "wifiBody": "A dual-band router so 2.4 GHz and 5 GHz devices can both join."
+  },
+  "steps": {
+    "eyebrow": "How it starts",
+    "title": "Three messages, then a visit.",
+    "oneTitle": "Send your area",
+    "oneBody": "WhatsApp the neighbourhood — Hayatabad, University Town, Saddar, or wherever you are in Peshawar.",
+    "twoTitle": "Pick a speed",
+    "twoBody": "20, 30, 40, 50, 100, or 300 Mbps. The price you see is the monthly price, tax included.",
+    "threeTitle": "Book the install",
+    "threeBody": "We confirm the street and agree a time. Nothing is scheduled from this website."
+  },
+  "plans": {
+    "eyebrow": "Home plans",
+    "title": "Six speeds. One set of extras.",
+    "subtitle": "Prices are monthly, in PKR, and include tax. Installation is booked only after we confirm your street.",
+    "homeTeaser": "A quick look at the lineup. The plans page has the same prices with a note on who each speed suits.",
+    "perMonth": "/ month",
+    "taxIncluded": "Tax included",
+    "newBadge": "NEW",
+    "speedLabel": "{mbps} megabits per second",
+    "mbps": "Mbps",
+    "fitLabel": "A good fit when",
+    "allPlans": "All plans"
+  },
+  "planFit": {
+    "20": "you want a smaller monthly bill for browsing and HD on a couple of screens.",
+    "30": "a few people at home are online through the day.",
+    "40": "the household streams in the evening.",
+    "50": "more devices are on the WiFi at the same time.",
+    "100": "a larger home is streaming heavily.",
+    "300": "you want the fastest home plan for lots of devices and large downloads."
+  },
+  "coverage": {
+    "eyebrow": "Peshawar",
+    "title": "Tell us the neighbourhood. We will confirm the street.",
+    "subtitle": "Hayatabad, University Town, Saddar, Gulbahar, Tehkal, and the areas around them are where most connections start. Tap a name to open WhatsApp with that area already written.",
+    "coreTitle": "Neighbourhoods on our list",
+    "coreBody": "These are the parts of Peshawar we plan around. Street-level availability is still confirmed in the chat.",
+    "askTitle": "More of the city",
+    "askBody": "If your street is missing, send the name. We would rather check than guess.",
+    "chipLabel": "WhatsApp FiberLink about {area}",
+    "mapLink": "See Peshawar on the contact map",
+    "browse": "All neighbourhoods"
+  },
+  "business": {
+    "eyebrow": "Offices, clinics, shops",
+    "title": "Business fiber, quoted for the site.",
+    "subtitle": "Dedicated capacity, a static IP when you need one, and a straight answer for a second branch. Tell us the area on WhatsApp. We price it after that, not from a form.",
+    "homeLink": "Looking for a home connection?",
+    "briefTitle": "What to send us",
+    "briefBody": "Area, roughly how many people use the line, and whether you need a static IP. That is enough to start.",
+    "cap1Title": "Dedicated capacity",
+    "cap1Body": "A business line sized for the office, not a resold home plan with a different label.",
+    "cap2Title": "Static IP",
+    "cap2Body": "Ask for it in the same WhatsApp message. We will say if it is available on the product you need.",
+    "cap3Title": "More than one site",
+    "cap3Body": "Hayatabad plus Saddar, a clinic in University Town, a shop in Karkhano — send each address.",
+    "cap4Title": "A site visit",
+    "cap4Body": "When the building needs a look, we agree a time on WhatsApp. We do not book it from this page.",
+    "whereTitle": "Where offices usually write from",
+    "whereBody": "Hayatabad, Cantt, Saddar, University Town, and Karkhano. Other parts of Peshawar are welcome — send the area."
+  },
+  "contact": {
+    "eyebrow": "WhatsApp and phone",
+    "title": "Talk to FiberLink.",
+    "subtitle": "Fill in the request. The button opens WhatsApp with your name, CNIC, plan, and address already written.",
+    "phoneLabel": "Sales line",
+    "hoursLabel": "Hours",
+    "addressLabel": "Peshawar",
+    "mapTitle": "Map of Peshawar",
+    "mapLink": "Open in Google Maps",
+    "mapNote": "The map is centred on Peshawar. Ask us for the office pin when you visit."
+  },
+  "faq": {
+    "title": "Questions we hear first",
+    "tax": {
+      "q": "Is tax included in the price?",
+      "a": "Yes. The monthly figure on each plan is the price with tax. There is no second tax line at the bottom of this site."
+    },
+    "included": {
+      "q": "What is included with every plan?",
+      "a": "200+ channels, OTT apps, and a dual-band WiFi router. That set is the same on 20, 30, 40, 50, 100, and 300 Mbps. You are choosing speed."
+    },
+    "forms": {
+      "q": "Where does my CNIC go?",
+      "a": "The apply button opens WhatsApp and puts your name, CNIC, mobile, plan, and address in the message. This website does not save the form."
+    },
+    "install": {
+      "q": "When can you install?",
+      "a": "It depends on the street. Send the area and we will confirm coverage, then agree a visit. We do not promise a same-day install from the website."
+    },
+    "business": {
+      "q": "Do you connect offices as well as homes?",
+      "a": "Yes. Business fiber is quoted separately. Use the Business page, or send a WhatsApp message with the office area."
+    },
+    "contract": {
+      "q": "How long is the contract?",
+      "a": "The term is confirmed with the plan on WhatsApp. We do not hide a lock-in period on this page."
+    },
+    "quote": {
+      "q": "How do business prices work?",
+      "a": "We quote after a short WhatsApp brief and, when the building needs it, a site visit. There is no online price list for dedicated lines."
+    },
+    "staticIp": {
+      "q": "Can I get a static IP?",
+      "a": "Ask in the WhatsApp message. We will tell you whether the business product you need includes one."
+    },
+    "branches": {
+      "q": "We have more than one site in Peshawar.",
+      "a": "Send each area — for example Hayatabad and Saddar. We will say what we can connect and what needs a visit."
+    },
+    "missing": {
+      "q": "My area is not on the list.",
+      "a": "Send the neighbourhood anyway. The list is where most requests start, not a closed gate."
+    },
+    "wholeCity": {
+      "q": "Do you cover every street in Peshawar?",
+      "a": "No. Fiber follows the streets we have built. We confirm your street on WhatsApp before we agree a visit."
+    }
+  },
+  "chat": {
+    "open": "Message FiberLink on WhatsApp",
+    "title": "WhatsApp FiberLink",
+    "body": "These notes open WhatsApp. This window is not a live agent, and the site does not save what you type.",
+    "coverage": "Check my area",
+    "plans": "Ask for home plans",
+    "business": "Business line",
+    "person": "Talk to the team",
+    "noteLabel": "Note to send on WhatsApp",
+    "notePlaceholder": "Or write a short note",
+    "send": "Send on WhatsApp"
+  },
+  "exit": {
+    "title": "Want us to check your street?",
+    "body": "Send the area on WhatsApp, or call the sales line. We confirm coverage before any visit.",
+    "dismiss": "Keep browsing"
+  },
+  "footer": {
+    "blurb": "FiberLink is a fiber internet provider for homes and businesses in Peshawar, Khyber Pakhtunkhwa.",
+    "areas": "Hayatabad · University Town · Saddar · Gulbahar · Tehkal",
+    "explore": "Explore",
+    "reach": "Reach us",
+    "rights": "FiberLink, Peshawar."
+  },
+  "notFound": {
+    "title": "This page is not on the site.",
+    "body": "The plans, coverage, and contact pages are still here.",
+    "home": "Back to home"
+  },
+  "error": {
+    "title": "Something went wrong loading this page.",
+    "body": "Try again. If it keeps happening, WhatsApp or call us and we will help from there.",
+    "retry": "Try again"
+  },
+  "reasons": {
+    "eyebrow": "Why people switch",
+    "title": "The price you see is the price you pay.",
+    "priceTitle": "Tax included",
+    "priceBody": "Rs. 2,900 to Rs. 25,999 a month. No second tax line after you apply.",
+    "visitTitle": "Street first, then a visit",
+    "visitBody": "We confirm the neighbourhood on WhatsApp before a technician is booked.",
+    "extrasTitle": "Same extras on every speed",
+    "extrasBody": "200+ channels, OTT apps, and dual-band WiFi, from 20 Mbps to 300 Mbps.",
+    "localTitle": "A Peshawar sales line",
+    "localBody": "Your request opens a WhatsApp chat. It is not stored on this website."
+  },
+  "ready": {
+    "eyebrow": "On installation day",
+    "title": "Keep these at the address.",
+    "cnicTitle": "The CNIC you entered",
+    "cnicBody": "The original card for the name on the request.",
+    "adultTitle": "An adult at home",
+    "adultBody": "Someone who can open the gate and show where the router should sit.",
+    "powerTitle": "A socket near the router",
+    "powerBody": "The dual-band router needs power close to where you actually use WiFi.",
+    "accessTitle": "A way in for the fiber",
+    "accessBody": "Tell us on WhatsApp if the building has a shaft, a roof, or a specific wall."
+  },
+  "lead": {
+    "eyebrow": "Connection request",
+    "title": "Send your details on WhatsApp.",
+    "privacy": "Name, CNIC, mobile, plan, and address are required. The button does not save them here. It opens WhatsApp with the message filled in for the FiberLink sales line.",
+    "name": "Full name (as on CNIC)",
+    "cnic": "CNIC",
+    "cnicHint": "13 digits, with dashes: 17301-1234567-1",
+    "mobile": "Mobile number",
+    "mobileHint": "A working WhatsApp number, 03XX XXXXXXX",
+    "type": "Connection",
+    "home": "Home",
+    "business": "Business",
+    "plan": "Plan",
+    "new": "NEW",
+    "area": "Area in Peshawar",
+    "areaPlaceholder": "Choose your area",
+    "address": "House and street",
+    "addressPlaceholder": "House number, street, phase",
+    "landmark": "Landmark",
+    "optional": "Optional",
+    "none": "Not given",
+    "submit": "Send to WhatsApp",
+    "fallback": "WhatsApp did not open. Tap here to send the request.",
+    "errorName": "Enter the full name from the CNIC.",
+    "errorCnic": "Enter a 13-digit CNIC, like 17301-1234567-1.",
+    "errorMobile": "Enter a Pakistan mobile number, like 0300 1234567.",
+    "errorPlan": "Choose a plan.",
+    "errorArea": "Choose your area in Peshawar.",
+    "errorAddress": "Enter the house and street so the team can find you.",
+    "message": "Assalam o Alaikum FiberLink. New connection request for Peshawar.\nName: {name}\nCNIC: {cnic}\nMobile: {mobile}\nConnection: {type}\nPlan: {plan}\nArea: {area}\nAddress: {address}\nLandmark: {landmark}"
+  },
+  "wa": {
+    "general": "Assalam o Alaikum FiberLink. I want home fiber in Peshawar. Please confirm coverage for my area and share the monthly plans.",
+    "areaKnown": "Assalam o Alaikum FiberLink. Please confirm home fiber coverage for {area}, Peshawar, and share the earliest installation time.",
+    "areaCustom": "Assalam o Alaikum FiberLink. My area is {area}, Peshawar. Please confirm if home fiber is available and share installation timing.",
+    "plan": "Assalam o Alaikum FiberLink. I want the {mbps} Mbps home plan ({price} per month, tax included) in Peshawar. Please confirm coverage and installation.",
+    "business": "Assalam o Alaikum FiberLink. I need business fiber in Peshawar. Please share dedicated options, static IP, and a time for a site visit.",
+    "chatCoverage": "Assalam o Alaikum FiberLink. Please check home fiber coverage for my street in Peshawar.",
+    "chatPlans": "Assalam o Alaikum FiberLink. Please share the current home plans for Peshawar, with monthly prices.",
+    "chatBusiness": "Assalam o Alaikum FiberLink. I need a business fiber connection in Peshawar. Please contact me about a dedicated line.",
+    "chatPerson": "Assalam o Alaikum FiberLink. I would like to speak with someone about a connection in Peshawar.",
+    "chatNote": "Assalam o Alaikum FiberLink. {note}",
+    "exit": "Assalam o Alaikum FiberLink. I was looking at your Peshawar plans. Please help me check coverage for my area."
+  }
+}
